@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ilo - Chaski Moquegua Tour</title>
+  <link rel="stylesheet" href="css/index.css" />
+  <style>
+    .destinos {
+      display: flex;
+      justify-content: center;
+      padding: 50px 20px;
+    }
+
+    .destino-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      background-color: rgba(240, 238, 168, 0.9);
+      border-radius: 30px;
+      padding: 40px;
+      max-width: 1200px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .texto-ilo {
+      flex: 1 1 500px;
+    }
+
+    .texto-ilo p {
+      font-size: 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .imagen-ilo {
+      flex: 1 1 350px;
+      position: relative;
+      text-align: center;
+    }
+
+    .imagen-ilo img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .overlay-text {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #c55900; /* amarillo claro sólido */
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      padding: 20px;
+      border-radius: 20px;
+      font-size: 26px;
+      text-align: justify;
+    }
+
+    .imagen-ilo:hover .overlay-text {
+      opacity: 1;
+    }
+
+    .overlay-contenido {
+      max-width: 90%;
+    }
+
+    .overlay-contenido h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 22px;
+      text-align: center;
+    }
+
+    .overlay-contenido hr {
+      border: none;
+      border-top: 2px solid #aaa;
+      margin: 10px 0 15px;
+    }
+
+    .boton-regresar {
+      display: block;
+      margin: 30px auto 0;
+      text-align: center;
+      font-weight: bold;
+      text-decoration: none;
+      color: white;
+      background-color: #f5a623;
+      padding: 12px 25px;
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display: flex; align-items: center;">
+      <img src="img/logo.png" alt="Logo" class="logo" />
+      <h1 style="margin-left: 15px; color: white;">CHASKI MOQUEGUA TOUR</h1>
+    </div>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="eventos.html">EVENTOS</a>
+      <a href="reservas.html">RESERVAS</a>
+      <a href="contacto.html">CONTACTO</a>
+    </nav>
+  </header>
+  
+  <section class="banner">
+    <div class="banner-imagen">
+      <img src="img/ilo-banner.jpg" alt="Ilo" />
+    </div>
+    <div class="banner-texto">
+      <h1>ILO - PUERTO DE ENCANTO</h1>
+    </div>
+  </section>
+
+  <section class="destinos">
+    <div class="destino-flex">
+      <div class="texto-ilo">
+        <p>
+          Ilo, ubicado en la costa sur del Perú, es un verdadero paraíso marino donde el sol brilla todo el año. Esta ciudad portuaria no solo encanta por sus paisajes, sino también por su hospitalidad y riqueza cultural. <br><br>
+          Su malecón turístico es ideal para disfrutar caminatas frente al mar, rodeado de esculturas, áreas verdes y restaurantes con vista panorámica. Puedes visitar el histórico Muelle Fiscal y observar las actividades pesqueras en el muelle artesanal. <br><br>
+          Para los amantes del mar, las playas como Pozo de Lisas, Puerto Inglés o Boca del Río son perfectas para nadar, practicar surf o simplemente relajarte con una vista inolvidable. La cocina ilena destaca por sus sabores intensos: el ceviche, el picante de mariscos y las conchas a la parmesana son imperdibles. <br><br>
+          Si visitas en junio, no te pierdas el tradicional Festival de San Pedro, una colorida celebración con procesiones, música y gastronomía típica que refleja la identidad del pueblo pescador. <br><br>
+          Ilo es un destino que combina naturaleza, cultura y sabor en un solo lugar.
+        </p>
+      </div>
+      <div class="imagen-ilo">
+        <img src="img/ilo-lateral.jpg" alt="Vista de Ilo">
+        <div class="overlay-text">
+          <div class="overlay-contenido">
+            <h3>Vista Panorámica de Ilo</h3>
+            <hr>
+            <p>
+              Esta imagen muestra el hermoso litoral de Ilo, con sus playas limpias, malecón turístico y una vista espectacular del Pacífico. Perfecto para quienes buscan paz y mar en el sur del Perú.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a href="index.html" class="boton-regresar">← Volver al inicio</a>
+
+  <footer>
+    © 2025 Chaski Moquegua Tour - Todos los derechos reservados
+  </footer>
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,260 @@
+/* --- ESTILO GENERAL --- */
+body { 
+  margin: 0;
+  font-family: 'Arial Black', sans-serif;
+  background-color: #f0df9a;
+  color: #000;
+}
+
+header {
+  background-color: #cfa821;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+nav a {
+  margin: 0 15px;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 39vh; /* Ajusta la altura a tu gusto */
+  overflow: hidden;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.hero-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* Recorta la imagen para que llene el contenedor */
+  object-position: center;   /* Centra la imagen en el contenedor */
+  z-index: 1;
+}
+
+.hero-texto {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  padding-top: 10vh;
+}
+
+.hero-texto h2 {
+  color: #808080;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.hero-texto h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+
+/* --- EVENTOS --- */
+.eventos {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.eventos h2 {
+  color: #cfa821;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.evento {
+  background-color: #e8c247;
+  border-radius: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.imagen-bus img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+.detalle {
+  max-width: 500px;
+  margin: 10px;
+  text-align: left;
+}
+
+.detalle h3 {
+  font-size: 24px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.detalle p {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.boton-reserva {
+  display: inline-block;
+  background: linear-gradient(to right, #d9a600, #c29200); 
+  color: #000;
+  font-weight: bold;
+  font-family: 'Arial Black', sans-serif; 
+  padding: 12px 28px;
+  border-radius: 40px; 
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease;
+  text-align: center;
+}
+
+.boton-reserva:hover {
+  background: linear-gradient(to right, #c29200, #a87b00); 
+  cursor: pointer;
+}
+
+
+/* --- FORMULARIO DE RESERVA --- */
+.reserva-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.formulario-reserva {
+  width: 50%;
+  background-color: #f0df9a;
+  padding: 40px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #f0df9a,
+    #f0df9a 50px,
+    #f0df9a 51px
+  );
+}
+
+.formulario-reserva h2 {
+  font-size: 28px;
+  color: #cfa821;
+  margin-bottom: 30px;
+}
+
+form {
+  background-color: #e8c247;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  background-color: #dcdcdc;
+  font-weight: bold;
+}
+
+form button {
+  background-color: #000;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.imagen-reserva {
+  width: 50%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start; /* Para mostrar la parte superior */
+  justify-content: center;
+  background-color: black;
+}
+.imagen-reserva-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
+  min-height: 100%;
+}
+
+.confirmacion-container {
+  background-color: #f5e09e;
+  height: 100vh;
+  text-align: center;
+  padding: 60px 20px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #f5e09e,
+    #f5e09e 50px,
+    #f5e09e 51px
+  );
+}
+
+.confirmacion-container h2 {
+  font-size: 36px;
+  color: #cfa821;
+  margin-bottom: 20px;
+}
+
+.icono-confirmacion {
+  font-size: 60px;
+  color: green;
+  margin-bottom: 30px;
+}
+
+.mensaje {
+  background-color: #e8c247;
+  border-radius: 20px;
+  padding: 30px;
+  display: inline-block;
+  max-width: 600px;
+  font-size: 22px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #cfa821;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+}

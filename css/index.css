@@ -1,0 +1,543 @@
+/* RESETEO GLOBAL PARA EVITAR DESBORDES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: #ffcc00;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #d1a635;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo {
+    height: 70px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+.asistente-flotante {
+    position: fixed;
+    top: 26%;
+    left: 9%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+  
+  .asistente-burbuja {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centra horizontalmente */
+    background-color: rgba(255, 255, 255, 0.8); /* blanco con transparencia */
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+    max-width: 250px;
+    text-align: center; /* centra el texto dentro */
+}
+
+  
+  .asistente-img {
+    width: 60px;
+    height: auto;
+    margin-right: 10px;
+  }
+  
+  .asistente-texto {
+    font-size: 14px;
+    color: #1a1a1a;
+    font-weight: bold;
+    line-height: 1.3;
+  }
+  
+  .whatsapp-icono {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    transition: transform 0.3s;
+  }
+  
+  .whatsapp-icono:hover {
+    transform: scale(1.1);
+  }
+  
+
+/* SLIDER AUTOMÁTICO CON CSS */
+.slider-css {
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: slideAnim 21s infinite;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    animation: zoom 7s ease-in-out infinite;
+}
+
+@keyframes zoom {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.s1 {
+    background-image: url("../img/atencion25.png");
+}
+
+.s2 {
+    background-image: url("../img/torata.png");
+}
+
+.s3 {
+    background-image: url("../img/ilo.jpg");
+}
+
+@keyframes slideAnim {
+    0%   { transform: translateX(0%); }
+    33.33%  { transform: translateX(0%); }
+    33.34%  { transform: translateX(-100%); }
+    66.66%  { transform: translateX(-100%); }
+    66.67%  { transform: translateX(-200%); }
+    100% { transform: translateX(-200%); }
+}
+
+.slide-text {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    max-width: 80%;
+}
+
+.slide-text h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.slide-text span {
+    color: #d1a635;
+    font-size: 1.2rem;
+}
+
+/* SECCIÓN DESTINOS */
+.destinos {
+    padding: 30px 0;
+    text-align: center;
+    background-image: url('../img/fondo-patron.png');
+    background-repeat: repeat;
+    background-size: auto;
+  }
+  
+
+.destinos h2 {
+    font-size: 2rem;
+    color: #333;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.destino {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #000;
+    transition: transform 0.3s ease;
+}
+
+.destino:hover {
+    transform: translateY(-5px);
+}
+
+.destino img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.destino span {
+    color: #d1a635;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+.servicios, .elegirnos, .testimonios {
+    padding: 40px 20px;
+    background-color: #24221c;
+    text-align: center;
+}
+
+.servicios h2, .elegirnos h2, .testimonios h2 {
+    font-size: 2rem;
+    color: #ffcd00;
+    margin-bottom: 20px;
+}
+
+.servicios ul {
+    list-style: none;
+    padding: 0;
+}
+
+.servicios li {
+    font-size: 1.1rem;
+    padding: 10px 0;
+}
+
+.servicio-item img {
+    width: 100%;
+    height: auto;
+    max-width: 1400px;       /* Limita el tamaño máximo si es necesario */
+    display: block;
+    margin: 0 auto 15px;         /* Centra la imagen horizontalmente */
+    border-radius: 10px;    /* Opcional: bordes suaves */
+  }
+  
+.servicio-item {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .servicio-item:hover {
+    transform: scale(1.2); /* Puedes subir a 1.3 si lo quieres más grande */
+    background-color: #fce47a; /* Fondo amarillo claro */
+    box-shadow: 6px 6px 25px rgba(0, 0, 0, 0.2); /* Sombra más notoria */
+  }
+  
+
+.elegirnos p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+.testimonios .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    justify-items: center;
+  }
+  
+  .testimonio {
+    background-color: #ffffff; /* amarillo suave */
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    max-width: 350px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .testimonio:hover {
+    transform: translateY(-5px);
+  }
+  
+  .img-testimonio {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid white;
+  }
+  
+  .testimonio p {
+    font-style: italic;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1rem;
+  }
+  
+  .testimonio strong {
+    color: #1a1a1a;
+    font-weight: bold;
+    font-size: 0.95rem;
+  }
+  
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #d1a635;
+    color: white;
+}
+
+/* IMAGEN PEQUEÑA */
+.img-pequeña {
+    width: 420px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+/* BANNER GENERAL */
+.banner {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.banner img {
+    width: 100%;
+    height: 70vh;
+    object-fit: cover;
+    filter: brightness(60%);
+    animation: zoom 10s ease-in-out infinite;
+}
+
+.banner h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SUBPÁGINAS */
+.contenido-pagina {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px 30px;
+    text-align: justify;
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #333333;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgba(209, 166, 53, 0.6);
+    border-radius: 15px;
+}
+
+/* BOTÓN DE REGRESO */
+.boton-regresar {
+    display: inline-block;
+    margin: 30px auto 0;
+    padding: 12px 24px;
+    background-color: #d1a635;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.boton-regresar:hover {
+    background-color: #b5892c;
+}
+
+/* FONDO PATRÓN */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../img/fondo-patron.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.60;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* RAZONES PARA ELEGIR */
+.razones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.razon {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.4s ease, transform 0.3s ease;
+}
+
+.razon:hover {
+    background-color: #f9dc63;
+    transform: translateY(-5px);
+}
+
+.razon h3 {
+    color: #333;
+    margin-top: 15px;
+    font-size: 1.2rem;
+}
+
+.razon p {
+    font-size: 1rem;
+    color: #555;
+}
+
+.razon {
+    text-align: center;
+}
+
+.razon img {
+    display: block;
+    margin: 0 auto 10px;
+    max-width: 280px; /* ajusta el tamaño si es necesario */
+}
+
+.metodos-pago {
+    background-color: #fff8d9;
+    padding: 30px 20px;
+    border-top: 2px solid #ffe066;
+    border-bottom: 2px solid #ffe066;
+  }
+  
+  .contenedor-pago {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .texto-pago h2 {
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+  }
+  
+  .texto-pago span {
+    color: #e4a600;
+    font-weight: bold;
+  }
+  
+  .imagen-pago img {
+    max-width: 650px;
+    height: auto;
+  }
+  
+  .destino,
+  .servicio-item,
+  .razon,
+  .testimonio {
+    
+    border-radius: 16px;
+    box-shadow: 0 30px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+  }
+  .seccion-informativa {
+    background-color: #f5a623;
+    color: white;
+    padding: 40px 20px;
+  }
+  
+  .info-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .info-redes {
+    text-align: center;
+  }
+  
+  .iconos-redes img {
+    width: 40px;
+    margin: 10 10px;
+  }
+  
+  .columna-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 350px;
+  }
+  
+  .logo-chaski, .libro-img {
+    width: 60px;
+    height: auto;
+    margin-top: 5px;
+  }
+  
+  .info-direcciones p, .info-politicas a {
+    margin: 10px 0;
+    font-size: 14px;
+  }
+  
+  .info-politicas a {
+    display: block;
+    margin-bottom: 5px;
+    color: white;
+    text-decoration: none;
+  }
+  
+  
+  
+  .info-politicas a:hover {
+    text-decoration: underline;
+  }
+  
+  
+  
+
+  

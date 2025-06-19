@@ -1,0 +1,144 @@
+/* Asegúrate de tener estas reglas en tu archivo contacto.css */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff8e1;
+}
+
+header {
+  background-color: #d4a514;
+  color: white;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+}
+.logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.banner-text {
+  position: absolute;
+  top: 45%;
+  width: 100%;
+  text-align: center;
+  color: white;
+  text-shadow: 3px 3px 6px black;
+}
+
+.banner-text h2 {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.banner-text h1 {
+  font-size: 45px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.contenido-contacto {
+  background-color: #f2da95;
+  padding: 30px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  text-align: center;
+}
+
+.contenido-contacto h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #b28700;
+  margin-bottom: 30px;
+}
+
+.info-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mapa {
+  background-color: #f6e588;
+  border-radius: 25px;
+  padding: 10px;
+  flex: 1 1 500px;
+  height: 350px;
+  max-width: 600px;
+}
+
+.datos-contacto {
+  background-color: #f6e588;
+  border-radius: 25px;
+  padding: 30px 40px;
+  flex: 1 1 500px;
+  max-width: 600px;
+  text-align: left;
+}
+
+.datos-contacto p {
+  font-size: 20px;
+  color: rgb(24, 6, 6);
+  font-weight: bold;
+  margin: 15px 0;
+}
+.datos-contacto p1 {
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+  margin: 10px 0 25px 0;
+  display: block;
+  text-shadow: 3px 3px 6px black;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #d4a514;
+  color: white;
+  margin-top: 40px;
+}

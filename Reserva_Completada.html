@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva Completada</title>
+  <link rel="stylesheet" href="css/reservas.css">
+  <style>
+  @media print {
+    body * {
+      visibility: hidden; /* Oculta todo */
+    }
+
+    #boleta, #boleta * {
+      visibility: visible; /* Muestra solo la boleta */
+    }
+
+    #boleta {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      margin: 0;
+      padding: 20px;
+    }
+
+    button {
+      display: none; /* Oculta botones al imprimir */
+    }
+  }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">CHASKI MOQUEGUA<br>TOUR</div>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="eventos.html">EVENTOS</a>
+      <a href="reservas.html" class="activo">RESERVAS</a>
+      <a href="contacto.html">CONTACTO</a>
+    </nav>
+  </header>
+
+  <main class="confirmacion-container">
+    <h2>RESERVA COMPLETADA</h2>
+    <div class="icono-confirmacion">✔️</div>
+
+    <div class="mensaje">
+      <button onclick="mostrarBoleta()" class="btn">MOSTRAR BOLETA</button>
+
+<div id="boleta" style="display:none; margin-top: 20px; border: 1px solid #ccc; padding: 15px;">
+  <h3>BOLETA DE RESERVA</h3>
+  <p><strong>Nombre:</strong> <span id="boleta-nombre"></span></p>
+  <p><strong>Correo:</strong> <span id="boleta-correo"></span></p>
+  <p><strong>Destino:</strong> <span id="boleta-destino"></span></p>
+  <p><strong>Fecha:</strong> <span id="boleta-fecha"></span></p>
+  <button onclick="window.print()">IMPRIMIR</button>
+</div>
+
+      <p><strong>Gracias por reservar con Chaski Moquegua Tour.</strong><br>
+      Te hemos enviado un correo de confirmación.</p>
+      <a href="reservas.html" class="btn">VOLVER AL INICIO</a>
+    </div>
+  </main>
+  <script>
+  function mostrarBoleta() {
+    document.getElementById("boleta-nombre").textContent = localStorage.getItem("reserva_nombre");
+    document.getElementById("boleta-correo").textContent = localStorage.getItem("reserva_correo");
+    document.getElementById("boleta-destino").textContent = localStorage.getItem("reserva_destino");
+    document.getElementById("boleta-fecha").textContent = localStorage.getItem("reserva_fecha");
+
+    document.getElementById("boleta").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
